@@ -2,7 +2,7 @@
 
 10	"Proceedings of The Seventh International Workshop on Computer Modeling and Intelligent Systems (CMIS-2024), Zaporizhzhia, Ukraine, May 3 2024. Edited by Sergey Subbotin" EXCLUDE. It is a comparison paper, not a review
 
-11 Most probably skip because it is not focused on CSLR but on educational platforms
+11 A Systematic Review of Accessibility Techniques for Online Platforms. EXCLUDE. Most probably skip because it is not focused on CSLR but on educational platforms
 
 14 "Deep_Learning_Approaches_for_Continuous_Sign_Languages" This paper has a plagiarism concern. Can we cite it after that?
 
