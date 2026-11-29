@@ -1,219 +1,79 @@
 ## 1. Paper identification
 
-- **Local ID:** Not provided. The filename prefix “9” is not treated as a confirmed study ID.
-- **Title:** *Reviewing 25 years of continuous sign language recognition research: Advances, challenges, and prospects.*
-- **Authors:** Sarah Alyami, Hamzah Luqman, Mohammad Hammoudeh.
-- **Publication:** 2024, *Information Processing and Management*, 61, 103774.
-- **DOI:** [10.1016/j.ipm.2024.103774](https://doi.org/10.1016/j.ipm.2024.103774). Bibliographic details verified on PDF p. 1.
-- **Paper type:** Survey/review.
-- **CSLR scope:** **CSLR-focused**. The review explicitly addresses continuous video-to-gloss recognition, distinguishes it from SLT, and organizes methods by spatial, temporal, and alignment components. Joint CSLR–SLT systems are included where recognition is involved. [PDF pp. 3–4, §§2–3]
-- **Inspection:** All 32 pages were inspected, including references, tables, and figures. No access or readability limitations prevented assessment. PDF page numbers match printed pagination.
+**Include in the CSLR review matrix.** Sarah Alyami, Hamzah Luqman, and Mohammad Hammoudeh’s _Reviewing 25 years of continuous sign language recognition research: Advances, challenges, and prospects_ is a **survey/review**. Its scope is **CSLR-focused**. The authors define the recognition target as an ordered sequence of glosses from continuous signing with unknown sign boundaries. They distinguish this from producing a grammatical spoken-language translation. [PDF p. 1, title and abstract; pp. 3–4, §§2–3]
 
+**Local ID:** `9`, taken from the uploaded filename. **Publication:** _Information Processing and Management_, 61 (2024), article 103774. [PDF p. 1, journal header and DOI]
 
 ## 2. Table 1 — Survey characteristics
 
-| ID | Title and DOI/URL | Period Covered | CSLR scope (CSLR-focused or broader survey with CSLR coverage) | Main Emphasis | Number of Included Studies and Previous Surveys | Number of previous surveys compared | Sign Languages Corpora | Input Data / Modalities | Claimed Contribution |
-|---|---|---|---|---|---|---|---|---|---|
-| Not provided | *Reviewing 25 years of continuous sign language recognition research: Advances, challenges, and prospects*. [DOI](https://doi.org/10.1016/j.ipm.2024.103774) | **1997–2023** in Table 1; search reportedly covers publications **until March 2024**. Preserve both statements. [p. 3, §2, Table 1] | **CSLR-focused**; discusses related SLT and joint recognition–translation architectures. [pp. 3–4] | Evolution and comparison of traditional and deep CSLR methods, emphasizing acquisition, modalities, manual/non-manual cues, spatial–temporal–alignment architectures, and benchmark performance. [pp. 13–24, §§4–5] | **126 studies reported**, reduced from 306 retrieved papers. Primary-study versus prior-survey breakdown: **Not reported**. [p. 3, §2] | **7**, counted from the seven prior-survey rows in Table 1, excluding “Our survey.” [p. 3] | **17 identifiable corpus entries** compared in Table 2: American—Purdue RVL-SLLL ASL, RWTH-BOSTON-104, ASL-Homework; German—SIGNUM, RWTH-PHOENIX-Weather, RWTH-PHOENIX-Weather-2014, RWTH-PHOENIX-Weather-2014-T, Scene-PHOENIX; Chinese—CSL, LMSLR, CSL-Daily; Arabic—Assaleh et al. (2010) corpus, ArSL for Deaf Drivers, ArabSign; Russian—TheRuSLan; Greek—Continuous GrSL; Kazakh-Russian—FluentSigners-50. [p. 7, Table 2] Other private collections and additional sign languages appear in the method review. [pp. 16, 21–22] | CSLR-specific: RGB, depth, skeleton/keypoints, optical flow, and multimodal combinations; sensor-derived hand/motion data, EMG, IMU, WiFi, RF, and radar signals. [pp. 8–11, §§3.3–3.4] | **Author claim:** comprehensive CSLR review spanning 25 years; seven-dimensional literature taxonomy; additional spatial/temporal/alignment classification of deep models; synthesis of challenges, datasets, non-manual cues, and research gaps. Positioned as broader and more CSLR-specific than preceding surveys. [pp. 1–3; p. 26, §7] |
+| ID  | Title and DOI/URL                                                                                                                                                                | Period Covered                                                                                                                                   | Publication type                                         | CSLR scope (CSLR-focused or broader survey with CSLR coverage)                                                                             | Main Emphasis                                                                                                                                                                                          | Number of Included Studies                                                                                                                                        | Number of previous surveys compared                                                     | Sign Languages Corpora                                                                                                                                                                                                                                                     | Input Data / Modalities                                                                                                                                                                                                                 | Claimed Contribution                                                                                                                                                                                                                                       |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 9   | Reviewing 25 years of continuous sign language recognition research: Advances, challenges, and prospects. [10.1016/j.ipm.2024.103774](https://doi.org/10.1016/j.ipm.2024.103774) | 1997–2023 in the authors’ comparison table. Search through March 2024. The results include 2024 studies. [PDF p. 3, §2, Table 1; p. 20, Table 8] | Survey/review of published studies. [PDF p. 1, abstract] | CSLR-focused. Joint CSLR–SLT systems are discussed where they produce or learn from gloss predictions. [PDF pp. 3–4, §§2–3; p. 18, §4.2.7] | Traces how CSLR systems capture signing, represent linguistic cues, model temporal context, and align frames to glosses, then compares recognition performance on shared datasets. [PDF pp. 19–24, §5] | **126** retained from **306** initial papers for the CSLR review. Separate counts of primary studies and included prior surveys: **Not reported**. [PDF p. 3, §2] | **7**, counted from the seven prior-survey rows above “Our survey.” [PDF p. 3, Table 1] | **17 public corpus entries**, mapped below to American, German, Arabic, Chinese, Russian, Greek, and the table’s Kazakh-Russian label. The wider research distribution also includes languages represented through study-specific data. [PDF p. 7, Table 2; p. 22, Fig. 9] | RGB, depth, skeleton/keypoints, RGB + depth, RGB + skeleton, and RGB + optical flow. Sensor studies also use glove measurements, EMG, inertial signals, WiFi, radio-frequency signals, and radar. [PDF pp. 8–11, §§3.3–3.4, Tables 3–5] | **Author claim.** The review unifies vision- and sensor-based CSLR in a seven-dimensional taxonomy, further classifies deep models by spatial, temporal, and alignment methods, and identifies research gaps. [PDF pp. 1–3, abstract and §§1–2; p. 26, §7] |
 
 ## 3. Table 2 — CSLR thematic coverage
 
-**Scoring:** `+` means substantive CSLR coverage is established; `−` means it is not established. Positive scores do not imply comprehensive treatment of every subtopic.
-
-| ID | Title and DOI/URL | Publication year | Publication venue | Corpora | Data acquisition methods | CSLR challenges | Manual and non-manual cues | Visual feature models | Temporal approaches | Alignment and decoding approaches | Learning strategies and knowledge transfer | Data augmentation | Language models | Generative models | Taxonomy | Applications | Ethical risks |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Not provided | *Reviewing 25 years of continuous sign language recognition research: Advances, challenges, and prospects*. [DOI](https://doi.org/10.1016/j.ipm.2024.103774) | 2024 [p. 1] | *Information Processing and Management*, 61, 103774 [p. 1] | **17 identifiable entries:** Purdue RVL-SLLL ASL; RWTH-BOSTON-104; SIGNUM; Assaleh et al. (2010) corpus; RWTH-PHOENIX-Weather; RWTH-PHOENIX-Weather-2014; RWTH-PHOENIX-Weather-2014-T; CSL; TheRuSLan; ArSL for Deaf Drivers; LMSLR; Continuous GrSL; CSL-Daily; ArabSign; FluentSigners-50; ASL-Homework; Scene-PHOENIX. [p. 7, Table 2] Total including unnamed private collections: **Unclear**. | **+** Camera and sensor capture, recording settings, and device trade-offs. [pp. 6, 8–9] | **+** Boundaries, epenthesis, co-articulation, dependencies, signer variation, and generalization. [pp. 4–6, 25–26] | **+ Both:** hands, face, mouthing, head/body pose, and gaze; integration and recognition roles. [pp. 10–13] | **+** CNN/3DCNN, GCN, ViT, and handcrafted feature approaches. [pp. 14–19] | **+** RNN/LSTM/GRU, temporal convolutions, Transformers, and trade-offs. [pp. 15–18, 22–23] | **+** HMM, CTC, modified CTC, RL, DTW, and RNN-Transducer. [pp. 12–15, 19] | **+** Pretraining, pseudo-label training, distillation, multilingual and cross-lingual learning. [pp. 15–18, 22] | **+** Paired video–gloss augmentation, LM-guided augmentation, and artificial backgrounds. [pp. 6, 16, 23] | **+** RNN/n-gram and BERT-based language information for recognition/training; no substantive modern generative-LLM treatment identified. [pp. 16–19] | **+** DBN as a generative feature model for sensor-based CSLR; GAN-based gloss production also described. No diffusion coverage identified. [pp. 18–19] | **+** Explicit multidimensional taxonomy and classification of reviewed architectures. [p. 5, Fig. 3; p. 24, Table 9] | **+** Deployment requirements for online/mobile CSLR and interactive recognition with user corrections. [pp. 18, 24–26] | **−** Not found after full-text inspection; technical diversity and robustness discussion does not establish ethical-risk analysis. |
+| ID  | Title and DOI/URL                                                                                                                                                                | Publication year | Publication venue                                  | Corpora                                                                                                                                                                                                                                                                                                                                                                                                                                | Data acquisition methods                                                                                           | CSLR challenges                                                                                                              | Manual and non-manual cues                                                                                                        | Visual feature models                                                                                                        | Temporal approaches                                                                                                          | Alignment and decoding approaches                                                                                                       | Learning strategies and knowledge transfer                                                                                              | Data augmentation                                                                                                    | Language models                                                                                                                                       | Generative models                                                                                                                  | Taxonomy                                                                                                                                                  | Applications                                                                                                                                                       | Ethical risks                                                                                                                                                                       |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 9   | Reviewing 25 years of continuous sign language recognition research: Advances, challenges, and prospects. [10.1016/j.ipm.2024.103774](https://doi.org/10.1016/j.ipm.2024.103774) | 2024 [PDF p. 1]  | _Information Processing and Management_ [PDF p. 1] | **17 public corpus entries.** **American:** Purdue RVL-SLLL ASL, RWTH-BOSTON-104, ASL-Homework. **German:** SIGNUM, RWTH-PHOENIX-Weather, RWTH-PHOENIX-Weather-2014, RWTH-PHOENIX-Weather-2014-T, Scene-PHOENIX. **Arabic:** Assaleh et al. (2010), ArSL for Deaf Drivers, ArabSign. **Chinese:** CSL, LMSLR, CSL-Daily. **Russian:** TheRuSLan. **Greek:** Continuous GrSL. **Kazakh-Russian:** FluentSigners-50. [PDF p. 7, Table 2] | **+** Compares cameras, wearable sensors, and contactless capture, including practical limits. [PDF pp. 8–9, §3.3] | **+** Explains unclear boundaries, movement epenthesis, co-articulation, and dependencies between signs. [PDF pp. 4–5, §3.1] | **+ Both.** Explains hand features, mouthing, facial expression, head movement, posture, and gaze. [PDF pp. 11–13, §3.5, Table 6] | **+** Compares CNN and 3DCNN features, skeleton GCNs, and ViT image encoders. [PDF pp. 17–19, §§4.2.4–4.2.8; p. 24, Table 9] | **+** Compares recurrent context, temporal convolution receptive fields, and Transformer self-attention. [PDF pp. 22–23, §5] | **+** Explains HMM and CTC alignment, illustrates CTC decoding, and examines alternatives. [PDF pp. 12–14, §3.6, Fig. 7; p. 19, §4.2.9] | **+** Analyzes pseudo-label training, distillation, pretraining, and cross-language transfer. [PDF pp. 15–17, §§4.2.2–4.2.4; p. 22, §5] | **+** Explains synchronized video–gloss edits and artificial background replacement. [PDF p. 6, §3.2; p. 16, §4.2.2] | **+** Describes gloss-trained language models used for contextual encoding, alignment, and pseudo-label selection. [PDF p. 16, §4.2.2; p. 18, §4.2.7] | **+** SLRGAN produces glosses. A deep belief network extracts WiFi features for an HMM recognizer. [PDF pp. 18–19, §§4.2.7, 4.2.9] | **+** Organizes studies by acquisition, cues, modeling, and other dimensions, then maps models to architectural roles. [PDF p. 5, Fig. 3; p. 24, Table 9] | **+** Discusses online recognition and an interactive correction workflow as application designs. Deployment evidence is limited. [PDF p. 18, §4.2.5; p. 26, §6.2] | **−** Language and signer representation are discussed chiefly as coverage and generalization problems. Substantive ethical analysis was not found. [PDF p. 4, §3.1; pp. 25–26, §6] |
 
 ## 4. Evidence and concerns report
 
-### Table 1 — Period Covered
+The assessment uses the attached 32-page PDF, including its figures, tables, and references. It contains no embedded supplementary files. Page references are 1-based file pages.
 
-- **Value/decision:** 1997–2023; stated search cutoff March 2024.
-- **Evidence and reasoning:** The “Our survey” row specifies 1997–2023, whereas §2 states that relevant publications were reviewed until March 2024. [PDF p. 3, Table 1, §2]
-- **Concerns:** These statements are inconsistent. The method tables also contain 2024 studies, so 2023 should not be presented as an unqualified final cutoff. [PDF pp. 20–21, Table 8]
-- **Manual verification:** Preserve separate fields for the stated coverage interval and search cutoff.
+### Survey characteristics
 
-### Table 1 — CSLR scope (CSLR-focused or broader survey with CSLR coverage)
+| Field                               | Evidence and coding rationale                                                                                                                                                                                                                                                                                                                                                      |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Period Covered                      | The “Our survey” row explicitly gives **1997–2023**. The selection paragraph on the same page says the authors reviewed publications through **March 2024**. Table 8 includes 2024 entries such as PA-CMA and AdaSize. Both dates belong in the extraction because they answer different questions. [PDF p. 3, §2, Table 1; p. 20, Table 8]                                        |
+| Publication type                    | The abstract identifies the article as a survey. Tables 7 and 8 attribute results to the original studies, and the data-availability statement reports that the authors used no data for this article. [PDF p. 1, abstract; p. 16, Table 7; pp. 20–21, Table 8; p. 27, Data availability]                                                                                          |
+| CSLR scope                          | The selection rules exclude isolated SLR and papers centered on other tasks such as translation and sign spotting. The recognition target preserves signed order. In joint systems, the intermediate gloss sequence provides an explicit CSLR component. [PDF pp. 3–4, §§2–3; p. 18, §4.2.7]                                                                                       |
+| Main Emphasis                       | Figure 2 introduces the spatial, temporal, and alignment modules. Section 5 uses this decomposition to explain benchmark results, including what changed as PHOENIX systems moved from hand-crafted features and HMMs to learned features and CTC. [PDF p. 4, Fig. 2; pp. 22–24, §5, Fig. 10 and Table 9; p. 25, Fig. 11]                                                          |
+| Number of Included Studies          | The authors report **306 retrieved → 126 retained** after topical and language exclusions. The review’s scope makes 126 the whole-review CSLR total. The seven comparison surveys have a separately documented role, but the PDF gives no publication-type breakdown of the 126. Subtracting seven to obtain a primary-study count would be unsupported. [PDF p. 3, §2; p. 26, §7] |
+| Number of previous surveys compared | **Counted from [PDF p. 3, §2, Table 1].** The seven are Aloysius and Geetha, Wadhawan and Kumar, Rastgoo et al., Adeyanju et al., Al-Qurishi et al., Papastratis et al., and El-Alfy and Luqman. Each has its own row scored against seven comparison criteria.                                                                                                                    |
+| Sign Languages Corpora              | Table 2 provides the corpus-to-language mapping below. Figure 9 answers a different question by charting languages across reviewed studies, including work using private data. Section 5 reports **16 languages**, although Fig. 9’s legend displays **17 labels**. The public-corpus mapping therefore uses Table 2 directly. [PDF p. 7, Table 2; p. 19, §5; p. 22, Fig. 9]       |
+| Input Data / Modalities             | The authors distinguish the capture device from the resulting representation. For example, skeleton data can come from Kinect or from keypoints estimated on RGB video. They also describe DeepFlow motion features used alongside RGB and distinguish these from measurements acquired through wearable or radio sensors. [PDF pp. 8–11, §§3.3–3.4, Tables 3–5]                   |
+| Claimed Contribution                | The authors position the review against earlier surveys that restricted the acquisition method, time period, model family, or depth of CSLR treatment. Their stated contribution covers both a broad taxonomy and a finer architectural classification. This is the authors’ positioning relative to the seven surveys they compared. [PDF pp. 2–3, §§1–2, Table 1; p. 26, §7]     |
 
-- **Value/decision:** CSLR-focused.
-- **Evidence and reasoning:** The review defines recognition as mapping frames to ordered glosses, explicitly distinguishes SLT, and reports excluding isolated SLR and studies not focused on recognition. [PDF pp. 3–4, §§2–3]
-- **Concerns:** Individual entries include joint recognition–translation systems and some task-boundary ambiguities. A CSLR focus does not guarantee that every cited study is exclusively CSLR.
-- **Manual verification:** Check ambiguous individual studies before reusing the authors’ 126-study set as a screened CSLR bibliography.
+### Corpora and counting decisions
 
-### Table 1 — Main Emphasis
+**Counted from [PDF p. 7, §3.2, Table 2]: 17 distinct public corpus entries.** Each row qualifies because the authors compare the corpus on several CSLR-relevant attributes, including vocabulary, sentence inventory, signers, modality, or domain. The following are the individual row locators.
 
-- **Value/decision:** Technical evolution, categorization, and performance comparison of CSLR.
-- **Evidence and reasoning:** Section 4 reviews traditional and deep architectures; §5 synthesizes acquisition, modality, cue, architecture, and benchmark trends. Table 9 explicitly separates spatial, temporal, and alignment methods. [PDF pp. 14–19, §4; pp. 22–24, §5, Table 9]
-- **Concerns:** Reported benchmark results come from cited studies, not a common experimental evaluation performed by the survey authors.
-- **Manual verification:** Not required for this characterization.
+| Sign language as labeled in Table 2 | Qualifying corpora and individual evidence                                                                                                                                                                       |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| American (3)                        | **Purdue RVL-SLLL ASL** [PDF p. 7, Table 2, row 1] · **RWTH-BOSTON-104** [row 2] · **ASL-Homework** [row 16]                                                                                                     |
+| German (5)                          | **SIGNUM** [PDF p. 7, Table 2, row 3] · **RWTH-PHOENIX-Weather** [row 5] · **RWTH-PHOENIX-Weather-2014** [row 6] · **RWTH-PHOENIX-Weather-2014-T** [row 7] · **Scene-PHOENIX** [row 17]                          |
+| Arabic (3)                          | **Assaleh, Shanableh, Fanaswala, Amin, and Bajaj (2010)**, listed under the authors’ names with no separate corpus title [PDF p. 7, Table 2, row 4] · **ArSL for Deaf Drivers** [row 10] · **ArabSign** [row 14] |
+| Chinese (3)                         | **CSL** [PDF p. 7, Table 2, row 8] · **LMSLR** [row 11] · **CSL-Daily** [row 13]                                                                                                                                 |
+| Russian (1)                         | **TheRuSLan** [PDF p. 7, Table 2, row 9]                                                                                                                                                                         |
+| Greek (1)                           | **Continuous GrSL** [PDF p. 7, Table 2, row 12]                                                                                                                                                                  |
+| Kazakh-Russian (1)                  | **FluentSigners-50** [PDF p. 7, Table 2, row 15]. The table’s exact language label is preserved.                                                                                                                 |
 
-### Table 1 — Number of Included Studies and Previous Surveys
+Three decisions affect reuse of this count.
 
-- **Value/decision:** 126 reported studies from 306 retrieved papers; primary-study/prior-survey breakdown Not reported.
-- **Evidence and reasoning:** The retrieval and reduction figures appear explicitly in §2; the conclusion repeats the 126-study total. [PDF p. 3, §2; p. 26, §7]
-- **Concerns:** The paper does not clearly reconcile this total with prior surveys or provide a separate count for primary research. Bibliography length and repeated benchmark rows are unsuitable substitutes.
-- **Manual verification:** Verify the membership of the 126-study set before treating it as 126 distinct primary CSLR studies.
+- **Releases and splits.** The 2012 PHOENIX release, Phoenix2014, Phoenix2014T, and Scene-PHOENIX have separate table rows and documented changes in data, annotation, or backgrounds. Phoenix2014SI is an evaluation split. CSL Split I/II and GrSL-SI/SD are likewise counted under their parent corpora. Phoenix2014T qualifies because the paper explicitly discusses its gloss annotations and reports CSLR results on it. [PDF pp. 6–7, §3.2, Table 2; pp. 20–21, Table 8]
+- **Private collections.** The all-corpora total is **Not reported**. Some additional collections receive substantive description, including Taiwanese signing captured with a DataGlove, 100 ASL sentences captured with WiFi from 30 signers, and nine Chinese Sign Language sentences used in a radio-frequency study. Across the methods tables, many dataset cells contain only a sample count or the label “Private,” which prevents reliable deduplication. **17 is the reproducible public inventory** and should retain that qualifier in a comparison matrix. [PDF p. 9, §3.3.2; p. 14, §4.1.1; p. 16, Table 7; p. 21, Table 8]
+- **Neighboring tasks.** How2Sign illustrates multi-view acquisition and is explicitly identified as an **SLT** dataset in that discussion. Kinetics-400, Sports1M, and UCF101 appear as sources of action-recognition pretraining. They support coding the relevant technique but do not enter the CSLR corpus inventory. [PDF p. 19, §5; p. 22, §5]
 
-### Table 1 — Number of previous surveys compared
+### Thematic decisions
 
-- **Value/decision:** **7, independently counted.**
-- **Evidence and reasoning:** Table 1 compares Aloysius and Geetha; Wadhawan and Kumar; Rastgoo et al.; Adeyanju et al.; Al-Qurishi et al.; Papastratis, Chatzikonstantinou, et al.; and El-Alfy and Luqman. Section 2 discusses their respective limitations. The current survey’s own row is excluded. [PDF p. 3, Table 1, §2]
-- **Concerns:** This is the number explicitly compared, not the number of all prior surveys cited or included within the reported 126.
-- **Manual verification:** Not required.
-
-### Table 1 — Sign Languages Corpora
-
-- **Value/decision:** The 17 identifiable corpus entries listed below, plus discussion of additional private collections.
-- **Evidence and reasoning:** Each language–corpus mapping is explicitly provided in Table 2. Broader research coverage includes additional languages in the method tables and language-distribution figure. [PDF p. 7, Table 2; pp. 16, 21, Tables 7–8; p. 22, Fig. 9]
-- **Concerns:** The prose says available datasets cover six languages, but Table 2 separately labels FluentSigners-50 “Kazakh-Russian.” Preserve this label without inferring its linguistic composition. [PDF pp. 6–7]
-- **Manual verification:** Resolve the language-label discrepancy and the corpus-count qualifications below.
-
-### Table 1 — Input Data / Modalities
-
-- **Value/decision:** Visual, pose, motion, physiological, and signal-based inputs.
-- **Evidence and reasoning:** Sections 3.3–3.4 explain camera and wearable/non-wearable acquisition, RGB/depth/skeleton representations, and optical flow. The review discusses modality combinations and their recognition benefits. [PDF pp. 8–11, §§3.3–3.4, Tables 3–5]
-- **Concerns:** Acquisition devices and input representations are different categories. Table 3 appears to reverse the RF/radar references relative to the prose. [PDF pp. 9–10]
-- **Manual verification:** Check the RF/radar mapping before extracting device-specific study assignments.
-
-### Table 1 — Claimed Contribution
-
-- **Value/decision:** Author-claimed comprehensive CSLR taxonomy and synthesis of methods, resources, challenges, and gaps.
-- **Evidence and reasoning:** The introduction lists contributions; §2 positions the review against earlier surveys; the conclusion specifies seven dimensions and the additional spatial/temporal/alignment classification. [PDF p. 2, §1; p. 3, §2; p. 26, §7]
-- **Concerns:** Comprehensiveness and novelty are author claims, not independently established findings.
-- **Manual verification:** Not required to record the claims; independent comparison is needed to assess them.
-
-### Table 2 — Corpora
-
-- **Value/decision:** **17 identifiable qualifying corpus entries**, counted from Table 2. The exhaustive total including unnamed private datasets is **Unclear**.
-- **Evidence and reasoning:** Table 2 provides a substantive comparison by language, vocabulary, sentences, signers, samples, modality, and domain. Each entry therefore qualifies even where accompanying prose is brief.
-
-| # | Corpus name as presented or identified in the PDF | Language as reported | Individual evidence |
-|---|---|---|---|
-| 1 | Purdue RVL-SLLL ASL | American | [PDF p. 7, Table 2, corresponding row] |
-| 2 | RWTH-BOSTON-104 | American | [PDF p. 7, Table 2, corresponding row] |
-| 3 | SIGNUM | German | [PDF p. 7, Table 2, corresponding row] |
-| 4 | Assaleh et al. (2010) corpus; no dataset name supplied | Arabic | [PDF p. 7, Table 2, author-labelled row] |
-| 5 | RWTH-PHOENIX-Weather | German | [PDF p. 7, Table 2, corresponding row] |
-| 6 | RWTH-PHOENIX-Weather-2014 | German | [PDF p. 7, Table 2, corresponding row] |
-| 7 | RWTH-PHOENIX-Weather-2014-T | German | [PDF p. 7, Table 2, corresponding row] |
-| 8 | CSL | Chinese | [PDF p. 7, Table 2, corresponding row] |
-| 9 | TheRuSLan | Russian | [PDF p. 7, Table 2, corresponding row] |
-| 10 | ArSL for Deaf Drivers | Arabic | [PDF p. 7, Table 2, corresponding row] |
-| 11 | LMSLR | Chinese | [PDF p. 7, Table 2, corresponding row] |
-| 12 | Continuous GrSL | Greek | [PDF p. 7, Table 2, corresponding row] |
-| 13 | CSL-Daily | Chinese | [PDF p. 7, Table 2, corresponding row] |
-| 14 | ArabSign | Arabic | [PDF p. 7, Table 2, corresponding row] |
-| 15 | FluentSigners-50 | Kazakh-Russian | [PDF p. 7, Table 2, corresponding row] |
-| 16 | ASL-Homework | American | [PDF p. 7, Table 2, corresponding row] |
-| 17 | Scene-PHOENIX | German | [PDF p. 7, Table 2, corresponding row] |
-
-- **Concerns:** The count is an extraction from this review, not external validation of dataset suitability. The following counting decisions apply:
-
-| Item | Treatment and reason |
-|---|---|
-| PHOENIX releases and Scene-PHOENIX | Counted separately because the paper identifies distinct releases, annotations, or augmented data. [PDF p. 6, §3.2] |
-| Phoenix2014SI | Not added: described as a signer-independent split of Phoenix2014. [PDF p. 6] |
-| CSL Split I/II; GrSL-SI/SD | Not added: evaluation partitions/protocols, not additional corpora. [PDF p. 6; p. 21, Table 8; pp. 23–24] |
-| How2Sign | Excluded from the confirmed CSLR count: explicitly introduced as an SLT dataset in the acquisition discussion. [PDF p. 19, §5] |
-| BSL-1K | Not added: no substantive corpus comparison or description establishing qualification was found; citation and bibliography presence are insufficient. [PDF pp. 8, 11, 22, 27] |
-| Kinetics-400, Sports1M, UCF101 | Excluded: discussed as action-recognition pretraining sources, not CSLR corpora. [PDF p. 22, §5] |
-| Unnamed/private collections | Additional candidates exist, but “Private” labels and sentence-count descriptions do not reliably establish distinct identities or eliminate reuse. [PDF pp. 16, 21, Tables 7–8] |
-
-- **Manual verification:** Confirm whether the comparison database should record **17 identifiable corpora** or attempt a larger count including private collections. The latter cannot be reliably finalized from the PDF alone.
-
-### Table 2 — Data acquisition methods
-
-- **Value/decision:** `+`.
-- **Evidence and reasoning:** The review explains camera recording, Kinect, gloves, EMG/IMU armbands, motion capture, smartwatches, WiFi, RF, and radar. It compares practical limitations such as cost, intrusiveness, noise, occlusion, and operating distance. Recording environments and crowdsourced smartphone capture are also discussed. [PDF p. 6, §3.2; pp. 8–9, §3.3]
-- **Concerns:** Strong technical capture coverage does not establish coverage of recruitment ethics or consent.
-- **Manual verification:** Check the RF/radar table discrepancy noted above.
-
-### Table 2 — CSLR challenges
-
-- **Value/decision:** `+`.
-- **Evidence and reasoning:** The review explains boundary detection, movement epenthesis, co-articulation, dependencies between signs, embedded fingerspelling, and signer variation. Later sections discuss constrained datasets, unseen signers, multimodal complexity, and real-time limitations. [PDF pp. 4–5, §3.1; pp. 25–26, §6]
-- **Concerns:** Some challenges also apply to broader SLR, but their connection to continuous recognition is explicit.
-- **Manual verification:** Not required.
-
-### Table 2 — Manual and non-manual cues
-
-- **Value/decision:** `+`, **both**.
-- **Evidence and reasoning:** Section 3.5 analyzes hand features and non-manual face, mouth, head, body, and gaze cues, explaining linguistic roles and integration into recognition systems. Table 6 organizes studies by cue combinations. [PDF pp. 10–13, §3.5, Table 6]
-- **Concerns:** Performance improvements described for individual studies are not pooled estimates.
-- **Manual verification:** Not required.
-
-### Table 2 — Visual feature models
-
-- **Value/decision:** `+`.
-- **Evidence and reasoning:** The review examines handcrafted features, CNN and 3DCNN backbones, skeleton GCNs, and ViTs, including architectural comparisons and limitations. [PDF pp. 14–19, §§4.1–4.2; p. 24, Table 9]
-- **Concerns:** Several architectures combine visual and temporal processing; categories overlap.
-- **Manual verification:** Not required.
-
-### Table 2 — Temporal approaches
-
-- **Value/decision:** `+`.
-- **Evidence and reasoning:** RNNs, LSTMs/BLSTMs, GRUs, temporal convolutions, and self-attention are reviewed in relation to sequence dependencies, variable sign lengths, and online processing. [PDF pp. 15–18, §§4.2.2–4.2.7; pp. 22–23, §5]
-- **Concerns:** The temporal role of a Transformer is distinguished from its use as a visual backbone.
-- **Manual verification:** Not required.
-
-### Table 2 — Alignment and decoding approaches
-
-- **Value/decision:** `+`.
-- **Evidence and reasoning:** Section 3.6 explains frame–gloss alignment, HMMs, CTC, modified CTC objectives, and RL. Traditional methods and RNN-Transducer receive further discussion. [PDF pp. 12–15, §§3.6–4.1; p. 19, §4.2.9]
-- **Concerns:** Coverage is stronger for alignment and training objectives than for detailed decoding/search algorithms.
-- **Manual verification:** Not required for the positive decision.
-
-### Table 2 — Learning strategies and knowledge transfer
-
-- **Value/decision:** `+`.
-- **Evidence and reasoning:** The review explains iterative pseudo-label training, isolated-sign pretraining, self-mutual knowledge distillation, shared multilingual backbones, and cross-lingual use of additional signs. It also compares action-recognition pretraining sources. [PDF pp. 15–17, §§4.2.2–4.2.4; p. 22, §5]
-- **Concerns:** The positive score does not imply a comprehensive self-supervised-learning survey. Few-shot and semi-supervised learning appear principally as future directions. [PDF p. 25, §6.2]
-- **Manual verification:** Not required.
-
-### Table 2 — Data augmentation
-
-- **Value/decision:** `+`.
-- **Evidence and reasoning:** CMA is explained through paired deletion, substitution, and addition operations on glosses and corresponding video frames; PA-CMA uses a language model to propose labels. Scene-PHOENIX introduces artificial backgrounds, and the discussion connects augmentation with unseen-sentence recognition. [PDF p. 6, §3.2; p. 16, §4.2.2; p. 23, §5]
-- **Concerns:** This is substantive but selective coverage, not a comprehensive inventory of spatial and temporal augmentation.
-- **Manual verification:** Not required.
-
-### Table 2 — Language models
-
-- **Value/decision:** `+`.
-- **Evidence and reasoning:** Concrete CSLR roles include generating augmentation labels, encoding gloss sequences with RNNs, n-gram modeling, BERT-based contextual training, and cross-modal sequence transduction. [PDF pp. 16–19, §§4.2.2–4.2.8]
-- **Concerns:** Conventional and BERT-based language modeling are covered. This does not establish coverage of modern generative LLMs; a model name containing “BERT” alone is not sufficient evidence.
-- **Manual verification:** Not required.
-
-### Table 2 — Generative models
-
-- **Value/decision:** `+`, narrowly supported; **diffusion not covered**.
-- **Evidence and reasoning:** The review explicitly identifies DBN as a generative graphical model and explains its use to extract WiFi features before HMM temporal recognition. It also describes SLRGAN’s GAN-generated glosses followed by Transformer translation. [PDF p. 19, §4.2.9; p. 18, §4.2.7]
-- **Concerns:** The stronger evidence concerns generative architectures used for recognition, not synthetic-video generation. GAN coverage is brief. Sign-language generation is proposed as a topic for future reviews. [PDF p. 26, §7]
-- **Manual verification:** Retain `+` under the supplied broad definition. Recode if the intended column is specifically about generative **training-data synthesis**.
-
-### Table 2 — Taxonomy
-
-- **Value/decision:** `+`.
-- **Evidence and reasoning:** Figure 3 explicitly organizes CSLR by acquisition, cues, datasets, modalities, evaluation, and approaches. Section 4 classifies methods, and Table 9 assigns studies to spatial, temporal, and alignment categories. [PDF p. 5, Fig. 3; pp. 13–19, §4; p. 24, Table 9]
-- **Concerns:** Figure 3’s branch labels do not correspond exactly to the seven dimensions stated in the abstract/conclusion.
-- **Manual verification:** Preserve the distinction between the claimed seven-dimensional taxonomy and the displayed diagram when reproducing it.
-
-### Table 2 — Applications
-
-- **Value/decision:** `+`.
-- **Evidence and reasoning:** Beyond the introductory list of possible uses, the review discusses online-recognition constraints, mobile/selfie-view deployment requirements, and interactive CSLR that incorporates user corrections. [PDF p. 18, §4.2.5; p. 24, §5; pp. 25–26, §6]
-- **Concerns:** Coverage concerns deployment requirements and proposed scenarios; it does not establish validated adoption or user benefit in operational deployments.
-- **Manual verification:** Not required under a definition accepting substantive deployment discussion.
-
-### Table 2 — Ethical risks
-
-- **Value/decision:** `−`.
-- **Evidence and reasoning:** **Not found after full-text inspection.** No substantive analysis was identified of consent, video privacy, community governance, representational harms, or consequences of recognition errors.
-- **Concerns:** Discussion of signer diversity, underserved languages, accessibility, and technical generalization does not by itself establish ethical analysis. The competing-interest statement concerns publication disclosure. [PDF pp. 25–27]
-- **Manual verification:** Not required for this coding decision.
+| Topic                                            | Evidence and rationale                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Data acquisition methods **+**                   | The review compares laboratory recording, broadcast footage, and crowdsourced smartphone/webcam video. Its device analysis connects capture choices to observable limitations, including glove fit, noise in muscle measurements, occlusion with Leap Motion, and operating distance for wireless sensing. [PDF p. 6, §3.2; pp. 8–9, §3.3]                                                                                                       |
+| CSLR challenges **+**                            | The authors distinguish **movement epenthesis**, the transition between signs, from **co-articulation**, where neighboring signs change how a sign itself is produced. They explain why both complicate recognition and why explicit segmentation errors can propagate into a recognizer. [PDF pp. 4–5, §3.1]                                                                                                                                    |
+| Manual and non-manual cues **+**                 | The paper covers handshape, orientation, location, and movement. It explains how mouthing can distinguish signs with similar manual forms and describes a system combining gloss, mouth-shape, and handshape streams to predict a gloss sequence. Table 6 maps cue combinations to studies. [PDF p. 2, §1; pp. 11–13, §3.5, Table 6]                                                                                                             |
+| Visual feature models **+**                      | The review explains what different encoders consume and learn. A 2D CNN can encode a frame, a 3DCNN can encode a short sequence, a GCN can model relationships between skeleton joints, and a ViT can encode image patches. Table 9 identifies studies using each for feature extraction. [PDF p. 15, §4.2; pp. 17–19, §§4.2.4–4.2.8; p. 24, Table 9]                                                                                            |
+| Temporal approaches **+**                        | The survey explains why BLSTMs benefit from past and future context, why that complicates online use, and how multi-scale temporal convolutions address signs of different durations. It separately identifies Transformers used for temporal self-attention. [PDF p. 18, §§4.2.5, 4.2.7; pp. 22–23, §5]                                                                                                                                         |
+| Alignment and decoding approaches **+**          | Figure 7 gives a worked CTC decoding example in which frame-level predictions collapse to **YOUR NAME WHAT**. The surrounding analysis covers missing frame labels, CTC’s independence assumption, modified losses, HMM alignment, and reinforcement learning for boundary detection. [PDF pp. 12–14, §3.6, Fig. 7]                                                                                                                              |
+| Learning strategies and knowledge transfer **+** | The evidence spans weak supervision through pseudo-label realignment, self-mutual knowledge distillation, pretraining on action or isolated-sign data, and transfer across sign languages. For cross-language transfer, the authors identify the cost of constructing sign dictionaries and mapping signs between languages. Few-shot learning is presented as a future direction. [PDF pp. 15–17, §§4.2.2–4.2.4; p. 22, §5; p. 25, §6.2]        |
+| Data augmentation **+**                          | Cross Modal Augmentation edits both the gloss sequence and corresponding video frames through deletion, substitution, or insertion. The review identifies the manual pseudo-labeling burden and explains how PA-CMA uses a language model to suggest labels. Scene-PHOENIX provides a second example through background replacement. [PDF p. 16, §4.2.2; p. 6, §3.2]                                                                             |
+| Language models **+**                            | Guo et al. use a BERT model trained on gloss sequences to improve the CSLR contextual module. Zheng et al. use gloss-based language-model pretraining for contextual encoding and alignment. These examples establish a recognition-side role independently of downstream translation. [PDF p. 18, §4.2.7; p. 19, §4.2.8]                                                                                                                        |
+| Generative models **+**                          | In SLRGAN, the **GAN produces glosses** and a subsequent Transformer translates them into text. A second example is a **deep belief network**, explicitly identified as generative, that extracts features from WiFi measurements for HMM-based CSLR. The positive score covers gloss prediction and feature learning. Synthetic signing-video generation is not established by these examples. [PDF p. 18, §4.2.7; p. 19, §4.2.9]               |
+| Taxonomy **+**                                   | Figure 3 organizes acquisition, feature types, datasets, modalities, tasks, metrics, and approaches. Table 9 applies a second classification to individual deep-learning studies according to spatial extraction, temporal modeling, and alignment. [PDF p. 5, Fig. 3; p. 24, Table 9]                                                                                                                                                           |
+| Applications **+**                               | The introduction lists settings such as classrooms and healthcare. The stronger evidence is the discussion of how waiting for a full video sequence affects online recognition and how users might correct predictions in an interactive system. The latter is a proposed workflow. The review does not report a field evaluation of it. [PDF p. 2, §1; p. 18, §4.2.5; p. 26, §6.2]                                                              |
+| Ethical risks **−**                              | **Primary reason: not found after full-text inspection.** The closest passages discuss signer appearance, underrepresented languages, and user corrections. They connect these issues to generalization, dataset construction, and prediction quality. They do not develop an ethical analysis of consent, video privacy, community governance, disparities in outcomes, or harm from recognition errors. [PDF p. 4, §3.1; pp. 25–26, §§6.1–6.2] |
 
 ## 5. Brief synthesis
 
-- **Main emphasis:** A technically broad, CSLR-focused review connecting acquisition, linguistic cues, architectures, alignment, and reported benchmark performance.
-- **Material limits:** Ethical risks are not substantively reviewed; generative-model and application coverage is narrower than the binary positive scores might suggest.
-- **Priority checks:** Preserve the conflicting coverage dates, avoid interpreting 126 as a verified primary-study count, and retain the distinction between 17 identifiable corpus entries and an unresolved total including private collections.
+- The survey’s strongest contribution to the matrix is its separation of **what the model sees**, **how it uses context across frames**, and **how it assigns glosses**. Table 9 makes those roles directly comparable across studies. [PDF pp. 22–24, §5, Fig. 10 and Table 9]
+- Two themes that are easy to overlook deserve positive scores. **Language models** influence recognition-side training and alignment, and **generative models** produce glosses or extract sensor features. Application coverage is principally about system design. Ethical risks receive no substantive treatment. [PDF pp. 16–19, §4.2; pp. 25–26, §6]
+- For quantitative reuse, retain **126 reviewed papers**, **7 prior surveys compared**, and **17 public corpus entries** as separate quantities. If extracting benchmark statistics next, flag the internal discrepancy for **Phoenix2014 vocabulary size**: Table 2 gives **2,048 signs**, while §6.1 gives **1,389**. [PDF p. 3, §2, Table 1; p. 7, Table 2; p. 25, §6.1]
