@@ -58,7 +58,7 @@ Create **one Markdown table with one data row**. Use these headers **verbatim an
 | Title and DOI/URL                          | Studie's title, DOI and URL                                                                                                                                                                                                               |
 | Publication year                           | Year of publication                                                                                                                                                                                                                       |
 | Publication venue                          | Name of the journal or conference in which the survey was published                                                                                                                                                                       |
-| Corpora                                    | Number of distinct corpora substantively described or compared for CSLR. Record their names and count dataset variants consistently.                                                                                                      |
+| Languages corpora                          | List of distinct sign languages substantively described or compared for CSLR. Write list, separated by comma (e.g. American, Chinese, German, Russian)                                                                                    |
 | Data acquisition methods                   | Discusses how CSLR data are collected: recording devices or sensors, capture settings, participant recruitment, or sourcing existing videos.                                                                                              |
 | CSLR challenges                            | Identifies and discusses technical challenges specific to CSLR                                                                                                                                                                            |
 | Manual and non-manual cues                 | Discusses manual cues—handshape, orientation, location, and movement—and/or non-manual cues—facial expression, mouthing, head and body movements—and their contributions to CSLR. Record whether manual, non-manual, or both are covered. |
@@ -68,10 +68,10 @@ Create **one Markdown table with one data row**. Use these headers **verbatim an
 | Learning strategies and knowledge transfer | Explores pretraining, self-supervision, weak supervision, distillation, and cross-language or cross-domain transfer.                                                                                                                      |
 | Data augmentation                          | Spatial/temporal transformations, and analysis of their benefits or limitations.                                                                                                                                                          |
 | Language models                            | Discusses a concrete role of language models in CSLR recognition, decoding, correction, or training.                                                                                                                                      |
-| Generative models                          | Discusses generative models used to support CSLR, identifying their purpose, such as synthetic training-data generation                                                                                                                   |
+| Generative models                          | Discusses generative models used to support CSLR, such as synthetic training-data generation                                                                                                                                              |
 | Taxonomy                                   | Provides an explicit classification of CSLR approaches into defined categories and organizes reviewed studies using that classification.                                                                                                  |
-| Applications                               | Discusses application scenarios or systems using CSLR.                                                                                                                                                                                    |
-| Ethical risks                              | Discusses ethical issues relevant to CSLR data or deployment, such as consent, video privacy, representational bias, Deaf community participation, or consequences of recognition errors.                                                 |
+| Applications                               | Lists availsble applications or systems using CSLR methods in production.                                                                                                                                                                 |
+| Ethical risks                              | Discusses ethical issues relevant to CSLR data or deployment, such as consent, video privacy, representational bias, Deaf community participation, etc.                                                                                   |
 
 ### Corpus-counting protocol
 
@@ -89,13 +89,13 @@ Apply **binary `+` / `−`** decisions to the **all thematic columns from Data a
 - For every `−`, specify one primary reason: `not found after full-text inspection`, `mentioned only`, `covered only for another task`, `ambiguous CSLR attribution`, or other.
 - Overlapping categories may each receive `+` when independently supported. For combined categories, state exactly which subcomponents are covered.
 
-In each thematic table cell, give the **sign plus a short justification**; append `manual check` if uncertain. Put detailed evidence and uncertainty in the report below.
+In each thematic table cell, give only the **sign (+ or -)**; append `(uncertain)` if uncertain. Put detailed evidence and uncertainty in the report below.
 
 ## Required response structure
 
 ### 1. Paper identification
 
-Local ID; title; authors; paper type; exact CSLR scope classification with brief rationale.
+Local ID; title; paper type; exact CSLR scope classification with brief rationale.
 
 ### 2. Table 1 — Survey characteristics
 
