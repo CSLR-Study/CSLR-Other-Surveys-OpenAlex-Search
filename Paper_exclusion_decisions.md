@@ -1,3 +1,5 @@
+2_Vision and sensor-based signer-independent framework for Arabic. EXCLUDE. It is not a dedicated review paper but comprehensive dissertation on 300 pages
+
 10	"Proceedings of The Seventh International Workshop on Computer Modeling and Intelligent Systems (CMIS-2024), Zaporizhzhia, Ukraine, May 3 2024. Edited by Sergey Subbotin" EXCLUDE. It is a comparison paper, not a review
 
 11 Most probably skip because it is not focused on CSLR but on educational platforms
