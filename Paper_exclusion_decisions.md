@@ -6,7 +6,11 @@
 
 14 "Deep_Learning_Approaches_for_Continuous_Sign_Languages" This paper has a plagiarism concern. Can we cite it after that?
 
+17 recent advancements in skeleton based slr. EXCLUDE. It is not CSLR-focused study
+
 21 "Expression of Concern: Deep Learning Approaches for Continuous Sign Language Recognition: A Comprehensive Review" EXCLUDE. Duplication
+
+22 Deep Learning for India’s Diverse Sign Languages. EXCLUDE. It is not CSLR-focused study
 
 25	A Deep Neural Framework for Continuous Sign Language Recognition by Iterative Training Survey. EXCLUDE. It contains 4 pages. No tables and grahps. Also its from 2019, too old
 
@@ -16,6 +20,7 @@
 
 29	"A Comprehensieve Survey on Sign Language Recognition and Translation". EXCLUDE. Preprint
 
+30 AI-Based Approaches for Brazilian Sign Language Recognition. EXCLUDE. Do not cover CSLR topic directly
 ---
 
 32 "Sri Lankan Tamil Sign Language" Exclude. It discusses primary isolated SLR task
