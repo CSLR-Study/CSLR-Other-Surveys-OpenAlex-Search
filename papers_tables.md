@@ -36,37 +36,23 @@
 
 ## Criteria definition
 
-| Column                                     | Descrption                                                                                                                                                                                                                                   |
-| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ID                                         | Relevant local ID of the study                                                                                                                                                                                                               |
-| Title and DOI/URL                          | Studie's title, DOI and URL                                                                                                                                                                                                                  |
-| Publication year                           | Year of publication                                                                                                                                                                                                                          |
-| Publication venue                          | Name of the journal or conference in which the survey was published                                                                                                                                                                          |
-| Corpora                                    | Number of distinct corpora substantively described or compared for CSLR. Record their names and count dataset variants consistently.                                                                                                         |
-| Data acquisition methods                   | Discusses how CSLR data are collected: recording devices or sensors, capture settings, participant recruitment, or sourcing existing videos.                                                                                                 |
-| CSLR challenges                            | Identifies and discusses technical challenges specific to CSLR                                                                                                                                                                               |
-| Manual and non-manual cues                 | Discussusses manual cues—handshape, orientation, location, and movement—and/or non-manual cues—facial expression, mouthing, head and body movements—and their contributions to CSLR. Record whether manual, non-manual, or both are covered. |
-| Visual feature models                      | Discusses models for extracting visual features                                                                                                                                                                                              |
-| Temporal approaches                        | Modeling sequences and motion using RNNs/LSTMs, temporal convolutions, Transformers, or other approaches.                                                                                                                                    |
-| Alignment and decoding approaches          | Discusses temporal alignment between video frames and gloss sequences, segmentation, and/or decoding approaches, including CTC and HMM-based methods.                                                                                        |
-| Learning strategies and knowledge transfer | Explores pretraining, self-supervision, weak supervision, distillation, and cross-language or cross-domain transfer.                                                                                                                         |
-| Data augmentation                          | Spatial/temporal transformations, synthetic training data, and analysis of their benefits or limitations.                                                                                                                                    |
-| Language models                            | Discusses a concrete role of language models in CSLR recognition, decoding, correction, or training.                                                                                                                                         |
-| Generative models                          | Discusses generative models used to support CSLR, identifying their purpose, such as synthetic training-data generation                                                                                                                      |
-| Taxonomy                                   | Provides an explicit classification of CSLR approaches into defined categories and organizes reviewed studies using that classification.                                                                                                     |
-| Applications                               | Discusses application scenarios or systems using CSLR.                                                                                                                                                                                       |
-| Ethical risks                              | Discusses ethical issues relevant to CSLR data or deployment, such as consent, video privacy, representational bias, Deaf community participation, or consequences of recognition errors.                                                    |
-
----
-
-Questions:
-
-- "Data augmentation" and "Generative models" columns kinda intersects, Should we merge them?
-
-- "Generative models" sounds too broad. Maybe narrow it to "Generative models in syntetic data generation" or "Syntetic data generation".
-
-- Corpuses are different languages or different datasets (could be in single langauge)?
-
-- Paper 12, page 9, table 6: Does it couns as Taxonomy by Framework?
-
-- Paper 14, criteria "Learning strategies and knowledge transfer". Там что то про это сказано, но нет отдельной главы про knowlledge transfer (как во многих других статьях). Ставить + или -? (Хороший пример на paper 23, page 11, keyword "transfer" )
+| Column                                     | Descrption                                                                                                                                                                                |
+| ------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ID                                         | Relevant local ID of the study                                                                                                                                                            |
+| Title and DOI/URL                          | Studie's title, DOI and URL                                                                                                                                                               |
+| Publication year                           | Year of publication                                                                                                                                                                       |
+| Publication venue                          | Name of the journal or conference in which the survey was published                                                                                                                       |
+| Corpora                                    | Number of distinct corpora substantively described or compared for CSLR. Record their names and count dataset variants consistently.                                                      |
+| Data acquisition methods                   | Discusses how CSLR data are collected: recording devices or sensors, capture settings, participant recruitment, or sourcing existing videos.                                              |
+| CSLR challenges                            | Identifies and discusses technical challenges specific to CSLR                                                                                                                            |
+| Manual and non-manual cues                 | Discussusses manual cues — handshape, orientation, location, and movement — and non-manual cues — facial expression, mouthing, head and body movements                                    |
+| Visual feature models                      | Discusses models for extracting visual features                                                                                                                                           |
+| Temporal approaches                        | Modeling sequences and motion using RNNs/LSTMs, temporal convolutions, Transformers, or other approaches.                                                                                 |
+| Alignment and decoding approaches          | Discusses temporal alignment between video frames and gloss sequences, segmentation, and/or decoding approaches, including CTC and HMM-based methods.                                     |
+| Learning strategies and knowledge transfer | Explores pretraining, self-supervision, weak supervision, distillation, and cross-language or cross-domain transfer.                                                                      |
+| Data augmentation                          | Spatial/temporal transformations, synthetic training data, and analysis of their benefits or limitations.                                                                                 |
+| Language models                            | Discusses a concrete role of language models in CSLR recognition, decoding, correction, or training.                                                                                      |
+| Generative models                          | Discusses generative models used to support CSLR, identifying their purpose, such as synthetic training-data generation                                                                   |
+| Taxonomy                                   | Provides an explicit classification of CSLR approaches into defined categories and organizes reviewed studies using that classification.                                                  |
+| Applications                               | Discusses application scenarios or systems using CSLR.                                                                                                                                    |
+| Ethical risks                              | Discusses ethical issues relevant to CSLR data or deployment, such as consent, video privacy, representational bias, Deaf community participation, or consequences of recognition errors. |
