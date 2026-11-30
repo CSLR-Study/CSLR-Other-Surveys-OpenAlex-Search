@@ -59,13 +59,13 @@ Create **one Markdown table with one data row**. Use these headers **verbatim an
 | Publication year                           | Year of publication                                                                                                                                                                                                                       |
 | Publication venue                          | Name of the journal or conference in which the survey was published                                                                                                                                                                       |
 | Languages corpora                          | List of distinct sign languages substantively described or compared for CSLR. Write list, separated by comma (e.g. American, Chinese, German, Russian)                                                                                    |
-| Data acquisition methods                   | Discusses how CSLR data are collected: recording devices or sensors, capture settings, participant recruitment, or sourcing existing videos.                                                                                              |
+| Data acquisition methods                   | Discusses how CSLR data are collected: recording devices or sensors, e.g. rgb camera, gloves, watches, sensors.                                                                                                                           |
 | CSLR challenges                            | Identifies and discusses technical challenges specific to CSLR                                                                                                                                                                            |
 | Manual and non-manual cues                 | Discusses manual cues—handshape, orientation, location, and movement—and/or non-manual cues—facial expression, mouthing, head and body movements—and their contributions to CSLR. Record whether manual, non-manual, or both are covered. |
 | Visual feature models                      | Discusses models for extracting visual features                                                                                                                                                                                           |
 | Temporal approaches                        | Modeling sequences and motion using RNNs/LSTMs, temporal convolutions, Transformers, or other approaches.                                                                                                                                 |
 | Alignment and decoding approaches          | Discusses approaches for temporal alignment between video frames and gloss sequences, segmentation, and/or decoding approaches, including CTC and HMM-based methods.                                                                      |
-| Learning strategies and knowledge transfer | Explores pretraining, self-supervision, weak supervision, distillation, and cross-language or cross-domain transfer.                                                                                                                      |
+| Learning strategies and knowledge transfer | Analyzes a learning strategy for continuous sign recognition. Has a dedicated section about learning strategies and knowledge transfer.                                                                                                   |
 | Data augmentation                          | Spatial/temporal transformations, and analysis of their benefits or limitations.                                                                                                                                                          |
 | Language models                            | Discusses a concrete role of language models in CSLR recognition, decoding, correction, or training.                                                                                                                                      |
 | Generative models                          | Discusses generative models used to support CSLR, such as synthetic training-data generation                                                                                                                                              |
@@ -107,11 +107,7 @@ One Markdown table using the exact Table 2 headers and order above. Include the 
 
 ### 4. Evidence and concerns report
 
-Provide **one entry for each substantive Table 1 field** (excluding ID and bibliographic identifiers) and **each Table 2 topic, including Corpora**. Cross-reference shared evidence rather than copying it repeatedly.
-
-### 5. Brief synthesis
-
-Up to **three concise bullets** summarizing the paper's main emphasis, material thematic limits, and priority manual checks. Make no claims about the entire review landscape from this single paper.
+Provide **one entry for each substantive Table 1 field** (excluding ID and bibliographic identifiers) and **each Table 2 topic, including Corpora**. Cross-reference shared evidence rather than copying it repeatedly. Be consice and write critical report without any fillers.
 
 ## Final consistency check
 
