@@ -15,7 +15,7 @@
     }
   },
   "human_decisions": {
-    "not_screened": 32,
-    "include": 1
+    "not_screened": 31,
+    "include": 2
   }
 }
