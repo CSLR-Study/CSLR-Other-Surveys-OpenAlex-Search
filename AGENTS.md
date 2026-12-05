@@ -15,6 +15,7 @@ The research window begins in 2020. Saved searches currently end on 2026-10-25; 
 - `work/runs/`: raw API responses, manifests, exports, and execution snapshots.
 - `work/screening.json`: AI proposals, criterion assessments, evidence references, and assessment histories.
 - `work/manual_decisions.csv`: independent human verdicts. Never replace these with AI proposals or infer them from supplied papers.
+- `work/manual_assessments.json`: researcher reasons, access notes, citation concerns, and separately attributed verification notes. `no_access` is an access status, not an eligibility verdict. Preserve manual/AI disagreements explicitly; case-specific manual exclusions do not automatically change M1–M3.
 - `work/sources/`, `work/sources.json`, and `work/assessment_batches/`: archived source material, acquisition metadata, and assessment inputs.
 - `work/evidence.json`, `work/web_checks.json`, and `work/merge_decisions.json`: supporting evidence and audit records.
 - `work/archive/` and `work/decisions.md`: preserved revisions and methodological history. Historical decisions may have been superseded.
@@ -67,7 +68,7 @@ python3 work/scripts/report.py
 python3 work/scripts/verify.py
 ```
 
-These commands use Python 3.10+ and the standard library, without network access. Report generation automatically updates the report timestamp when manual decisions change. For other new reporting editions, set `report_generated_utc` explicitly. Verify that HTML, data, evidence links, and counts agree before handing off.
+These commands use Python 3.10+ and the standard library, without network access. Report generation automatically updates the report timestamp when manual decisions or assessment notes change. For other new reporting editions, set `report_generated_utc` explicitly. Verify that HTML, data, evidence links, and counts agree before handing off.
 
 For relevant code changes, also run the existing offline tests:
 
@@ -79,6 +80,6 @@ Give scripts a short description and usage example in their docstrings. Explain 
 
 ## Known issues after the repository split
 
-The root `protocol.md` was removed, but `retrieve.py` still attempts to snapshot it for new runs, `test_screening_report.py` uses it as a fixture path, and screening metadata and prompts still reference it. Before new retrieval or work on these components, reconcile those dependencies with the retained screening criteria. Archived run protocols are historical snapshots, not the current screening authority.
+The root `protocol.md` was removed, but `retrieve.py` still attempts to snapshot it for new runs, and historical screening metadata and prompts still reference it. Before new retrieval or work on these components, reconcile those dependencies with the retained screening criteria. Archived run protocols are historical snapshots, not the current screening authority. Screening tests now use their own file as a synthetic evidence-path fixture.
 
 `prompts/ai-screening-prompt.md` also contains an older candidate count and a more detailed per-paper report format. Use the active selection and current generator contract instead. Do not recreate removed matrix-analysis files to satisfy stale references.

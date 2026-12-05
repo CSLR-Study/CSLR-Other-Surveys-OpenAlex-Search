@@ -130,5 +130,16 @@
     "evidence_scope": "Saved candidate abstract; targeted cited-study abstracts/locators for existing full-text uncertainty",
     "full_text_download_retried": false
   },
-  "human_decision": "not_screened"
+  "human_decision": "exclude",
+  "manual_assessment": {
+    "reported_by": "researcher",
+    "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+    "candidate_number_at_recording": 2,
+    "reason": "Not a dedicated review paper; a comprehensive dissertation of approximately 300 pages.",
+    "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+    "verification_note": "Dissertation format and page count are researcher-reported. The saved abstract describes original frameworks plus a systematic review; the AI assessment remains uncertain about M1.",
+    "criteria": [
+      "M1"
+    ]
+  }
 }

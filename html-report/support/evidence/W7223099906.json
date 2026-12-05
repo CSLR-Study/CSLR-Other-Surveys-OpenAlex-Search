@@ -77,5 +77,23 @@
     "execution_sha256": "139127892e2ddda707617d624dd857fd45bea9f80ab00152887a9efb59137ec2",
     "lead_review": "Evidence and criterion application checked before integration; AI proposal only."
   },
-  "human_decision": "not_screened"
+  "human_decision": "not_screened",
+  "manual_assessment": {
+    "reported_by": "researcher",
+    "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+    "candidate_number_at_recording": 24,
+    "access_status": "no_access",
+    "reason": "Full text not accessible to the researcher.",
+    "provenance": "User-provided NO_ACCESS note; no exclusion decision supplied.",
+    "verification_note": "The researcher reports no access, but a full-text DOCX and extracted text are already archived as indian2026-docx. The saved full-text AI assessment proposes inclusion; manual eligibility remains undecided.",
+    "evidence": [
+      {
+        "evidence_level": "full_text",
+        "path": "work/sources/indian2026-docx.txt",
+        "url": "https://zenodo.org/api/records/23527486/files/AI-Based%20Real-Time%20Continuous%20Indian%20Sign%20Language%20Recognition%20A%20Review.docx/content",
+        "locator": "Abstract; Section III.A–C and Table I",
+        "observation": "Archived extracted text exists and was inspected for the earlier full-text assessment."
+      }
+    ]
+  }
 }

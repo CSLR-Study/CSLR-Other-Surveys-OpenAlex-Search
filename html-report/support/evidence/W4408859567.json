@@ -82,5 +82,39 @@
     "execution_sha256": "139127892e2ddda707617d624dd857fd45bea9f80ab00152887a9efb59137ec2",
     "lead_review": "Evidence and criterion application checked before integration; AI proposal only."
   },
-  "human_decision": "include"
+  "human_decision": "include",
+  "manual_assessment": {
+    "reported_by": "researcher",
+    "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+    "candidate_number_at_recording": 14,
+    "reason": "Plagiarism concern raised; asks whether the paper can still be cited.",
+    "provenance": "User question; existing manual inclusion retained pending a new decision.",
+    "verification_note": "IEEE reports an Expression of Concern issued on 22 July 2026. Its cause could not be verified from the accessible publisher material; plagiarism and a retraction are not established by this check.",
+    "citation_guidance": "If discussed, explicitly disclose and cite the concern notice. For substantive claims, prefer independently checked original studies. Recheck publisher status before manuscript submission. This is citation advice, not a new screening verdict.",
+    "links": [
+      {
+        "label": "IEEE article and concern flag",
+        "url": "https://ieeexplore.ieee.org/abstract/document/10937713"
+      },
+      {
+        "label": "Expression of Concern (separate notice)",
+        "url": "https://doi.org/10.1109/ACCESS.2026.3715908"
+      }
+    ],
+    "evidence": [
+      {
+        "evidence_level": "metadata_only",
+        "url": "https://ieeexplore.ieee.org/abstract/document/10937713",
+        "locator": "Publisher search-result extract inspected during this update",
+        "passage": "Expression of Concern was issued for this article on 22 July 2026.",
+        "access_limitation": "Direct publisher page required JavaScript/robot verification; notice DOI could not be opened. Cause and any later resolution were not verified."
+      },
+      {
+        "evidence_level": "metadata_only",
+        "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/scientific-misconduct-expressions-of-concern-and-retraction.html",
+        "locator": "Scientific Misconduct, Expressions of Concern, and Retraction; search-result extract",
+        "observation": "An expression of concern may be published while integrity concerns are investigated. This is general editorial guidance, not evidence about the cause of this particular notice."
+      }
+    ]
+  }
 }

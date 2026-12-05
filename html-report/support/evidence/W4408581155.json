@@ -129,5 +129,14 @@
     "evidence_scope": "Saved candidate abstract; targeted cited-study abstracts/locators for existing full-text uncertainty",
     "full_text_download_retried": false
   },
-  "human_decision": "not_screened"
+  "human_decision": "not_screened",
+  "manual_assessment": {
+    "reported_by": "researcher",
+    "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+    "candidate_number_at_recording": 16,
+    "access_status": "no_access",
+    "reason": "Full text not accessible to the researcher.",
+    "provenance": "User-provided NO_ACCESS note; no exclusion decision supplied.",
+    "verification_note": "Saved screening has abstract evidence only and calls for full-text assessment. Access difficulty is recorded separately from eligibility."
+  }
 }

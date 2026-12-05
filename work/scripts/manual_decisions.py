@@ -1,7 +1,8 @@
 """Load human verdicts from the dedicated CSV without changing AI assessments.
 
 Usage: imported by report.py, html_report.py and verify.py during offline builds.
-Edit only the decision column in work/manual_decisions.csv, then run report.py.
+Edit verdicts in work/manual_decisions.csv and notes in manual_assessments.json,
+then run report.py. Notes preserve researcher attribution separately from AI evidence.
 """
 import csv
 import json
@@ -35,6 +36,12 @@ def load_screening(work):
     screening = json.loads((work / 'screening.json').read_text())
     records = screening['records']
     decisions = read_decisions(work / 'manual_decisions.csv', {r['openalex_id'] for r in records})
+    notes_path = work / 'manual_assessments.json'
+    notes = json.loads(notes_path.read_text())['records'] if notes_path.exists() else {}
+    if set(notes) - decisions.keys():
+        raise ValueError('Manual assessment notes contain unknown candidate IDs')
     for record in records:
         record['human_decision'] = decisions[record['openalex_id']]
+        if record['openalex_id'] in notes:
+            record['manual_assessment'] = notes[record['openalex_id']]
     return screening

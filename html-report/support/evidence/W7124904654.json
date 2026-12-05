@@ -331,5 +331,16 @@
     "The Results paragraph claims three continuous studies without naming them; the abstract and Table 5 explicitly identify a single-study continuous synthesis. This reporting inconsistency remains; exclusion is based on identifiable study coverage under M2."
   ],
   "resolution_note": "The supplied full PDF resolves the archival limitation. Primary-source inspection resolves the previously ambiguous Buttar entry as dynamic-sign clip classification under this project's CSLR definition; Bencherif's mixed results concern static and dynamic classes. The two-study comparison requirement is not met.",
-  "human_decision": "not_screened"
+  "human_decision": "exclude",
+  "manual_assessment": {
+    "reported_by": "researcher",
+    "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+    "candidate_number_at_recording": 17,
+    "reason": "Not a CSLR-focused study.",
+    "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+    "verification_note": "The saved full-text AI assessment also fails M2: it does not establish comparisons of two distinct CSLR studies.",
+    "criteria": [
+      "M2"
+    ]
+  }
 }

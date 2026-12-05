@@ -138,7 +138,7 @@ def main(check=False):
         ['<code>include</code>','Advance to full-text assessment','Eligible review'],
         ['<code>exclude</code>','Clearly fails a criterion','Fails a criterion after assessment'],
         ['<code>uncertain</code>','Issue unresolved; seek full text or verification','Eligibility unresolved; record next action']], 'Meaning of each verdict by assessment stage'))
-    sections.append('<p>Every exclusion requires a linked criterion, a paper-specific explanation and evidence identifying the source and relevant passage, metadata field or full-text page, section or table. Uncertainty requires the unresolved issue and proposed next action.</p></section>')
+    sections.append('<p>AI exclusions require a linked criterion, a paper-specific explanation and evidence identifying the source and relevant passage, metadata field or full-text page, section or table. Uncertainty requires the unresolved issue and proposed next action.</p><p>Manual reasons are researcher-supplied judgments. Case-specific exclusions for publication type or narrower scope are recorded separately from M1–M3; they do not change the AI criteria. NO_ACCESS records the researcher’s access status, not an exclusion or proof that no archived copy exists.</p></section>')
     rows=[]
     for number, (wid,item) in enumerate(corpus.items(), start=1):
         w=item['work']; routes=sorted({p['query'] for p in item['provenance']})
@@ -158,8 +158,18 @@ def main(check=False):
         manual = record.get('manual_assessment', {})
         if manual.get('criteria'):
             human_cell += '<br>' + ', '.join(link('#'+c,c) for c in manual['criteria'])
+        if manual.get('access_status') == 'no_access':
+            human_cell += '<br><strong>NO_ACCESS (researcher)</strong>'
+        if manual.get('reason'):
+            human_cell += '<p><strong>Researcher note:</strong> '+h(manual['reason'])+'</p>'
+        if manual.get('citation_guidance'):
+            human_cell += '<p><strong>Citation guidance:</strong> '+h(manual['citation_guidance'])+'</p>'
+        for source in manual.get('links', []):
+            human_cell += '<p>'+link(source['url'],source['label'])+'</p>'
         rows.append([h(number),paper, ' · '.join(link('#query-'+q,q) for q in routes),decision,human_cell])
-    sections.append('<section id="candidates"><p class="eyebrow">03 · Collected records</p><h2>Candidates</h2><p class="section-intro">Query IDs link to exact searches. AI verdicts link to short paper reports and supporting evidence. AI proposals are separate from independent manual decisions.</p>'+table(['№','Paper','Discovery routes','AI screening decision','Manual screening decision'],rows,f'All {len(records)} candidates; AI proposals by assessment stage')+'</section>')
+    manual_counts = ', '.join(f'{human.get(v,0)} {v.replace("_", " ")}' for v in ['include','exclude','uncertain','not_screened'])
+    no_access = sum(r.get('manual_assessment',{}).get('access_status') == 'no_access' for r in records)
+    sections.append('<section id="candidates"><p class="eyebrow">03 · Collected records</p><h2>Candidates</h2><p class="section-intro">Query IDs link to exact searches. AI verdicts link to short paper reports and supporting evidence. AI proposals are separate from independent manual decisions.</p><p>Manual decisions: '+h(manual_counts)+f'. Researcher NO_ACCESS notes: {no_access}.</p>'+table(['№','Paper','Discovery routes','AI screening decision','Manual screening decision'],rows,f'All {len(records)} candidates; AI proposals by assessment stage')+'</section>')
     css = '''
 *{box-sizing:border-box}html{scroll-padding-top:24px}body{margin:0;background:#f3f5f7;color:#283642;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
 main{max-width:1180px;margin:32px auto;padding:48px 56px;background:#fff;border:1px solid #e1e7eb;border-radius:12px}

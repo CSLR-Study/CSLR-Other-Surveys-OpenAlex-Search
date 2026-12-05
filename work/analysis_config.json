@@ -6,7 +6,7 @@
   "verification_runs": [],
   "pilot_run": "20261025T080219770846Z-pilot",
   "date": "2026-10-25",
-  "report_generated_utc": "2026-11-01T09:32:33.596223+00:00",
+  "report_generated_utc": "2026-12-05T17:40:22.623336+00:00",
   "selected_queries": {
     "20261025T080315329549Z-full": [
       "q11",
@@ -22,5 +22,6 @@
   },
   "expected_candidate_count": 33,
   "selection_revision": "work/archive/2026-11-01-selection-revision.json",
-  "manual_decisions_sha256": "3798df32fae4b621df2963d88f0a05a2823881908f09027e2e07fa4adc49c071"
+  "manual_decisions_sha256": "3dc9aab6a1584777d6021089ead60a3254d8745eea6fa7b655b0afa5db6bb260",
+  "manual_assessments_sha256": "d76a2a2cd4b8e82e4555d15543d1d33228d09745c14a0c5e08fc5da4d8f8afc7"
 }

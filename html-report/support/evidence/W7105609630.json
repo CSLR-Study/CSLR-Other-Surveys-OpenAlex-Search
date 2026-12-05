@@ -160,5 +160,13 @@
     "evidence_scope": "Saved candidate abstract; targeted cited-study abstracts/locators for existing full-text uncertainty",
     "full_text_download_retried": false
   },
-  "human_decision": "not_screened"
+  "human_decision": "exclude",
+  "manual_assessment": {
+    "reported_by": "researcher",
+    "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+    "candidate_number_at_recording": 33,
+    "reason": "Discusses primarily isolated sign language recognition.",
+    "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+    "verification_note": "Researcher assessment recorded. The saved full-text AI assessment remains uncertain because a second distinct CSLR study was not verified."
+  }
 }

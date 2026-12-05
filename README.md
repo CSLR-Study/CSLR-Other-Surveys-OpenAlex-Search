@@ -28,6 +28,6 @@ docker build -t cslr-report html-report
 docker run --rm -p 8080:80 cslr-report
 ```
 
-To record a manual verdict, edit only the `decision` field in [work/manual_decisions.csv](work/manual_decisions.csv): `include`, `exclude`, `uncertain`, or `not_screened`. Then rebuild and verify. AI assessments live separately in `work/screening.json`; active runs and queries are selected in `work/analysis_config.json`.
+To record a manual verdict, edit only the `decision` field in [work/manual_decisions.csv](work/manual_decisions.csv): `include`, `exclude`, `uncertain`, or `not_screened`. Reasons and access notes live in [work/manual_assessments.json](work/manual_assessments.json); `NO_ACCESS` does not mean exclusion. Then rebuild and verify. AI assessments live separately in `work/screening.json`; active runs and queries are selected in `work/analysis_config.json`.
 
 Live retrieval requires `OPENALEX_API_KEY` in `.env` (see [.env.example](.env.example)) and the maintenance steps in `AGENTS.md`. Optional PDF extraction requires `pypdf`; neither is needed to view or rebuild the saved report.

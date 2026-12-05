@@ -2,7 +2,8 @@
 """Rebuild merged corpus, screening exports, counts, and comparison from saved inputs.
 
 Usage: python3 work/scripts/report.py
-No network. Inputs: analysis_config.json, screening.json, manual_decisions.csv, evidence.json.
+No network. Inputs: analysis_config.json, screening.json, manual_decisions.csv,
+manual_assessments.json (optional), evidence.json.
 """
 import csv
 from collections import Counter
@@ -59,6 +60,12 @@ def main():
         config['manual_decisions_sha256'] = manual_hash
         config['report_generated_utc'] = datetime.now(timezone.utc).isoformat()
         save(WORK / 'analysis_config.json', config)
+    notes_path = WORK / 'manual_assessments.json'
+    notes_hash = hashlib.sha256(notes_path.read_bytes()).hexdigest() if notes_path.exists() else None
+    if config.get('manual_assessments_sha256') != notes_hash:
+        config['manual_assessments_sha256'] = notes_hash
+        config['report_generated_utc'] = datetime.now(timezone.utc).isoformat()
+        save(WORK / 'analysis_config.json', config)
     evidence = read(WORK / 'evidence.json')
     build_reports(screening['records'], corpus)
     reserved = sum(read(p).get('credits_reserved',0) for p in (WORK / 'runs').glob('*/manifest.json'))
@@ -76,11 +83,16 @@ def main():
               'task_budget_credits':300, 'credits_reserved':reserved,'observed_successful_credits':observed,
               'query_counts':queries,'cross_run_doi_conflicts':conflicts}
     save(WORK / 'corpus.json', list(corpus.values())); save(WORK / 'summary.json', counts)
-    fields=['openalex_id','title','ai_decision','human_decision','stage','evidence_level','reason','source_ids']
+    fields=['openalex_id','title','ai_decision','human_decision','stage','evidence_level','reason','source_ids',
+            'manual_reason','manual_access_status','manual_verification_note']
     with (WORK / 'screening.csv').open('w',newline='') as handle:
         writer=csv.DictWriter(handle, fieldnames=fields, lineterminator='\n');writer.writeheader()
         for wid, row in rows.items():
+            manual = row.get('manual_assessment', {})
             writer.writerow({**{f:row.get(f,'not_checked') for f in fields},'title':corpus[wid]['work']['display_name'],
+                             'manual_reason':manual.get('reason',''),
+                             'manual_access_status':manual.get('access_status',''),
+                             'manual_verification_note':manual.get('verification_note',''),
                              'source_ids':'|'.join(row['source_ids'])})
     lines = ['# CSLR search and screening report', '',
              f"{len(rows)} candidates. AI decisions are proposals; manual decisions remain independent.", '']

@@ -1,0 +1,209 @@
+{
+  "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+  "previous_manual_decisions_csv": "openalex_id,decision,title\nW3024060113,not_screened,Understanding vision-based continuous sign language recognition\nW6997309381,not_screened,Vision and sensor-based signer-independent framework for Arabic sign language recognition / Ahmad Sami Abd Alkareem Al-Shamayleh\nW3046952127,not_screened,Sign Language Recognition: A Deep Survey\nW3165431157,not_screened,\"AUTOMATIC ARABIC SIGN LANGUAGE RECOGNITION: A REVIEW, TAXONOMY, OPEN CHALLENGES, RESEARCH ROADMAP AND FUTURE DIRECTIONS\"\nW4285792148,not_screened,A comprehensive survey and taxonomy of sign language research\nW4313412839,not_screened,A Systematic Mapping of Computer Vision-Based Sign Language Recognition\nW4387844301,not_screened,Recent progress in sign language recognition: a review\nW4390107804,not_screened,Continuous Sign Language Recognition Using Combination of Two Stream 3DCNN and SubUNet\nW4398763293,include,\"Reviewing 25 years of continuous sign language recognition research: Advances, challenges, and prospects\"\nW6949155979,not_screened,\"Proceedings of The Seventh International Workshop on Computer Modeling and Intelligent Systems (CMIS-2024), Zaporizhzhia, Ukraine, May 3, 2024. Edited by Sergey Subbotin\"\nW4404247797,not_screened,A Systematic Review of Accessibility Techniques for Online Platforms: Current Trends and Challenges\nW6981314463,not_screened,DYNAMIC SIGN LANGUAGE RECOGNITION AND TRANSLATION THROUGH DEEP LEARNING: A SYSTEMATIC LITERATURE REVIEW\nW4409426808,not_screened,Deep Learning in Sinhala Sign Language Recognition: A Systematic Decade Review\nW4408859567,include,Deep Learning Approaches for Continuous Sign Language Recognition: A Comprehensive Review\nW4415763805,not_screened,A Critical Review on Video-Based Continuous Sign Language Recognition\nW4408581155,not_screened,A Critical Study of Recent Deep Learning-Based Continuous Sign Language Recognition\nW7124904654,not_screened,RECENT ADVANCEMENTS IN SKELETON-BASED SIGN LANGUAGE RECOGNITION\nW4417473484,not_screened,\"Arabic Sign Language Recognition: A Multimodal Systematic Review, Taxonomy, and Benchmark Recommendations\"\nW7116134615,not_screened,A Deep Neural Framework for Continuous Sign Language Recognition via Iterative Training\nW7162827361,not_screened,Systematic Mapping and Benchmarking of Sign Language Datasets\nW7170206172,not_screened,Expression of Concern: Deep Learning Approaches for Continuous Sign Language Recognition: A Comprehensive Review\nW7166669486,not_screened,Deep Learning for India's Diverse Sign Languages\nW7172124593,not_screened,From Data Gloves to Deep Networks: A Survey of Sign Language Recognition and Multimodal Approach\nW7223099906,not_screened,AI-Based Indian Sign Language Recognition\nW3024462586,not_screened,A Deep Neural Framework for Continuous Sign Language Recognition by Iterative Training Survey\nW3080888993,not_screened,Quantitative Survey of the State of the Art in Sign Language Recognition\nW4378468504,not_screened,A Comparative Analysis of Techniques and Algorithms for Recognising Sign Language\nW7121016685,not_screened,\"A Comprehensive Survey on Sign Language Recognition: Advances, Techniques and Applications\"\nW4414769190,not_screened,A Comprehensieve Survey on Sign Language Recognition and Translation\nW4416744680,not_screened,\"AI-Based Approaches for Brazilian Sign Language Recognition: A Systematic Literature Review: Insights on Methods, Metrics, and Resources for LIBRAS Recognition\"\nW7155605949,not_screened,\"Automatic Arabic Sign Language Recognition: A Comprehensive and Critical Review of Methods, Datasets, Challenges, and Future Directions\"\nW7221015162,not_screened,Sri Lankan Tamil Sign Language Recognition Using Machine Learning and Computer Vision: A Systematic Literature Review\nW7105609630,not_screened,Real-Time Sign Language Recognition and Translation: A Survey of Deep Learning Techniques\n",
+  "source": "User-requested exclusions, NO_ACCESS entries and citation question",
+  "new_manual_assessments": {
+    "W6997309381": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 2,
+      "reason": "Not a dedicated review paper; a comprehensive dissertation of approximately 300 pages.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "Dissertation format and page count are researcher-reported. The saved abstract describes original frameworks plus a systematic review; the AI assessment remains uncertain about M1.",
+      "criteria": [
+        "M1"
+      ]
+    },
+    "W6949155979": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 10,
+      "reason": "A comparison paper, not a review.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "The indexed candidate is the complete proceedings volume; the comparison paper is one constituent work. The saved AI assessment independently excludes the volume under M1.",
+      "criteria": [
+        "M1"
+      ]
+    },
+    "W4404247797": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 11,
+      "reason": "Most probably exclude: focused on educational platforms rather than CSLR.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "Manual scope exclusion retained as requested. The saved full-text AI assessment identifies qualifying CSLR comparisons in Section 3.3; broader reviews remain eligible under the current M1–M3 criteria."
+    },
+    "W7124904654": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 17,
+      "reason": "Not a CSLR-focused study.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "The saved full-text AI assessment also fails M2: it does not establish comparisons of two distinct CSLR studies.",
+      "criteria": [
+        "M2"
+      ]
+    },
+    "W7170206172": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 21,
+      "reason": "Duplication.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "A separate concern notice linked to paper 14, not another eligible review or a duplicate bibliographic record. Retained in the discovery audit and excluded from review selection.",
+      "criteria": [
+        "M1"
+      ],
+      "related_openalex_id": "W4408859567"
+    },
+    "W7166669486": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 22,
+      "reason": "Not a CSLR-focused study.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "Manual exclusion retained; the saved AI assessment leaves the two-study CSLR threshold unresolved."
+    },
+    "W3024462586": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 25,
+      "reason": "Four pages, no tables or graphs; reported as from 2019 and too old.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "Date correction: the saved PDF page 1 states February 2020, pp. 620–623; OpenAlex records 2020-02-02. The 2019 date is not supported. The existing AI exclusion instead rests on insufficient CSLR comparisons (M2). Length or missing graphics alone is not an M1–M3 rule.",
+      "criteria": [
+        "M2"
+      ],
+      "evidence": [
+        {
+          "evidence_level": "full_text",
+          "path": "work/sources/moni2020.txt",
+          "url": "https://www.ijtsrd.com/papers/ijtsrd30032.pdf",
+          "locator": "PDF page 1, issue header and suggested citation",
+          "passage": "Volume 4 Issue 2, February 2020; pp.620-623."
+        }
+      ]
+    },
+    "W3080888993": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 26,
+      "reason": "Preprint.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "Excluded on the researcher’s stated preprint basis. Publication status was not independently rechecked in this update; no general preprint exclusion has been added to M1–M3."
+    },
+    "W4378468504": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 27,
+      "reason": "Preprint.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "Excluded on the researcher’s stated preprint basis. Publication status was not independently rechecked in this update; no general preprint exclusion has been added to M1–M3."
+    },
+    "W4414769190": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 29,
+      "reason": "Preprint.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "Excluded on the researcher’s stated preprint basis. Publication status was not independently rechecked in this update; no general preprint exclusion has been added to M1–M3."
+    },
+    "W4416744680": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 30,
+      "reason": "Does not cover the CSLR topic directly.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "The saved full-text AI assessment also fails M2: only one distinct continuous-recognition study was identified.",
+      "criteria": [
+        "M2"
+      ]
+    },
+    "W7221015162": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 32,
+      "reason": "Discusses primarily isolated sign language recognition.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "Researcher assessment recorded. Saved title/abstract screening retained possible CSLR coverage; full text was not retrieved, so the isolated-only characterization is not independently verified."
+    },
+    "W7105609630": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 33,
+      "reason": "Discusses primarily isolated sign language recognition.",
+      "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+      "verification_note": "Researcher assessment recorded. The saved full-text AI assessment remains uncertain because a second distinct CSLR study was not verified."
+    },
+    "W4313412839": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 6,
+      "access_status": "no_access",
+      "reason": "Full text not accessible to the researcher.",
+      "provenance": "User-provided NO_ACCESS note; no exclusion decision supplied.",
+      "verification_note": "Saved screening has abstract evidence only and calls for full-text assessment. Access difficulty is recorded separately from eligibility."
+    },
+    "W4408581155": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 16,
+      "access_status": "no_access",
+      "reason": "Full text not accessible to the researcher.",
+      "provenance": "User-provided NO_ACCESS note; no exclusion decision supplied.",
+      "verification_note": "Saved screening has abstract evidence only and calls for full-text assessment. Access difficulty is recorded separately from eligibility."
+    },
+    "W7223099906": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 24,
+      "access_status": "no_access",
+      "reason": "Full text not accessible to the researcher.",
+      "provenance": "User-provided NO_ACCESS note; no exclusion decision supplied.",
+      "verification_note": "The researcher reports no access, but a full-text DOCX and extracted text are already archived as indian2026-docx. The saved full-text AI assessment proposes inclusion; manual eligibility remains undecided.",
+      "evidence": [
+        {
+          "evidence_level": "full_text",
+          "path": "work/sources/indian2026-docx.txt",
+          "url": "https://zenodo.org/api/records/23527486/files/AI-Based%20Real-Time%20Continuous%20Indian%20Sign%20Language%20Recognition%20A%20Review.docx/content",
+          "locator": "Abstract; Section III.A–C and Table I",
+          "observation": "Archived extracted text exists and was inspected for the earlier full-text assessment."
+        }
+      ]
+    },
+    "W4408859567": {
+      "reported_by": "researcher",
+      "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+      "candidate_number_at_recording": 14,
+      "reason": "Plagiarism concern raised; asks whether the paper can still be cited.",
+      "provenance": "User question; existing manual inclusion retained pending a new decision.",
+      "verification_note": "IEEE reports an Expression of Concern issued on 22 July 2026. Its cause could not be verified from the accessible publisher material; plagiarism and a retraction are not established by this check.",
+      "citation_guidance": "If discussed, explicitly disclose and cite the concern notice. For substantive claims, prefer independently checked original studies. Recheck publisher status before manuscript submission. This is citation advice, not a new screening verdict.",
+      "links": [
+        {
+          "label": "IEEE article and concern flag",
+          "url": "https://ieeexplore.ieee.org/abstract/document/10937713"
+        },
+        {
+          "label": "Expression of Concern (separate notice)",
+          "url": "https://doi.org/10.1109/ACCESS.2026.3715908"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_level": "metadata_only",
+          "url": "https://ieeexplore.ieee.org/abstract/document/10937713",
+          "locator": "Publisher search-result extract inspected during this update",
+          "passage": "Expression of Concern was issued for this article on 22 July 2026.",
+          "access_limitation": "Direct publisher page required JavaScript/robot verification; notice DOI could not be opened. Cause and any later resolution were not verified."
+        },
+        {
+          "evidence_level": "metadata_only",
+          "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/scientific-misconduct-expressions-of-concern-and-retraction.html",
+          "locator": "Scientific Misconduct, Expressions of Concern, and Retraction; search-result extract",
+          "observation": "An expression of concern may be published while integrity concerns are investigated. This is general editorial guidance, not evidence about the cause of this particular notice."
+        }
+      ]
+    }
+  }
+}

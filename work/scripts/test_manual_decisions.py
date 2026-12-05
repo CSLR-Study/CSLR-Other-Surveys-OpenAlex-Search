@@ -42,6 +42,29 @@ class ManualDecisionsTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'invalid decision'):
             read_decisions(self.path, {'W1'})
 
+    def test_access_notes_do_not_override_verdict_or_ai(self):
+        original = {'records': [{'openalex_id': 'W1', 'ai_decision': 'include',
+                                 'stage': 'full_text', 'reason': 'AI rationale'}]}
+        source = self.work / 'screening.json'
+        source.write_text(json.dumps(original))
+        self.write([['W1', 'not_screened', 'Paper']])
+        notes = {'records': {'W1': {'access_status': 'no_access',
+                                   'reason': 'Researcher cannot access full text'}}}
+        (self.work / 'manual_assessments.json').write_text(json.dumps(notes))
+        result = load_screening(self.work)['records'][0]
+        self.assertEqual(result['human_decision'], 'not_screened')
+        self.assertEqual(result['ai_decision'], 'include')
+        self.assertEqual(result['reason'], 'AI rationale')
+        self.assertEqual(result['manual_assessment'], notes['records']['W1'])
+        self.assertEqual(json.loads(source.read_text()), original)
+
+    def test_unknown_manual_note_candidate_rejected(self):
+        (self.work / 'screening.json').write_text(json.dumps({'records': [{'openalex_id': 'W1'}]}))
+        self.write([['W1', 'include', 'Paper']])
+        (self.work / 'manual_assessments.json').write_text(json.dumps({'records': {'W2': {}}}))
+        with self.assertRaisesRegex(ValueError, 'unknown candidate'):
+            load_screening(self.work)
+
     def test_duplicate_id(self):
         self.write([['W1', 'include', 'Paper'], ['W1', 'exclude', 'Paper']])
         with self.assertRaisesRegex(ValueError, 'duplicate candidate'):

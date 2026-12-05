@@ -60,5 +60,17 @@
     "execution_sha256": "139127892e2ddda707617d624dd857fd45bea9f80ab00152887a9efb59137ec2",
     "lead_review": "Evidence and criterion application checked before integration; AI proposal only."
   },
-  "human_decision": "not_screened"
+  "human_decision": "exclude",
+  "manual_assessment": {
+    "reported_by": "researcher",
+    "recorded_utc": "2026-12-05T17:40:22.537612+00:00",
+    "candidate_number_at_recording": 21,
+    "reason": "Duplication.",
+    "provenance": "User-provided manual exclusion decision; not an independent AI finding.",
+    "verification_note": "A separate concern notice linked to paper 14, not another eligible review or a duplicate bibliographic record. Retained in the discovery audit and excluded from review selection.",
+    "criteria": [
+      "M1"
+    ],
+    "related_openalex_id": "W4408859567"
+  }
 }

@@ -32,6 +32,9 @@ def verify_screening():
     corpus={i['work']['id'].split('/')[-1]:i for i in json.loads((ROOT/'work/corpus.json').read_text())}
     analysis=json.loads((ROOT/'work/analysis_config.json').read_text())
     assert analysis['manual_decisions_sha256'] == hashlib.sha256((ROOT/'work/manual_decisions.csv').read_bytes()).hexdigest(), 'Manual verdicts changed; run report.py'
+    notes_path = ROOT/'work/manual_assessments.json'
+    if notes_path.exists():
+        assert analysis['manual_assessments_sha256'] == hashlib.sha256(notes_path.read_bytes()).hexdigest(), 'Manual notes changed; run report.py'
     expected=analysis['expected_candidate_count']
     assert len(records)==len(corpus)==expected
     assert len({r['openalex_id'] for r in records})==expected
@@ -47,6 +50,10 @@ def verify_screening():
     by_id={r['openalex_id']:r for r in records}
     for row in rows:
         assert all(row[k]==by_id[row['openalex_id']][k] for k in ('stage','ai_decision','human_decision'))
+        manual = by_id[row['openalex_id']].get('manual_assessment', {})
+        for field, key in [('manual_reason','reason'), ('manual_access_status','access_status'),
+                           ('manual_verification_note','verification_note')]:
+            assert row[field] == manual.get(key, ''), (row['openalex_id'], field)
     page=ROOT/'html-report/index.html'; parser=Links(); parser.feed(page.read_text())
     assert len(parser.ids)==len(set(parser.ids)), 'Duplicate HTML anchors'
     def check_link(url, base):

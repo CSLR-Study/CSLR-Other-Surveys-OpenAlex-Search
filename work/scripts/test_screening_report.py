@@ -15,7 +15,7 @@ class ScreeningTests(unittest.TestCase):
                     description='A survey of visual sign recognition.', reason='Broader review warrants full-text assessment.',
                     criteria={k:dict(status='uncertain',reason='Needs assessment') for k in ('M1','M2','M3')},
                     failed_criteria=[], source_ids=['test-source'],
-                    evidence=[dict(source_id='test-source',url='https://example.org/paper',path='protocol.md',
+                    evidence=[dict(source_id='test-source',url='https://example.org/paper',path='work/scripts/test_screening_report.py',
                                    locator='Abstract',passage='Synthetic test fixture')],
                     unresolved_issues=[], next_action='', classification=None, qualifying_studies=[], assessments=[])
 
