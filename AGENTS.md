@@ -20,7 +20,7 @@ The research window begins in 2020. Saved searches currently end on 2026-10-25; 
 - `work/evidence.json`, `work/web_checks.json`, and `work/merge_decisions.json`: supporting evidence and audit records.
 - `work/archive/` and `work/decisions.md`: preserved revisions and methodological history. Historical decisions may have been superseded.
 - `work/scripts/`: reusable Python tooling. `report.py` builds the corpus, summary, screening exports, HTML/data snapshot, and per-paper reports.
-- `html-report/`: generated publication artifacts and hosting configuration. The Dockerfile is `html-report/Dockerfile`; nginx serves the site.
+- `html-report/`: generated publication artifacts. `.github/workflows/pages.yml` rebuilds and verifies saved results, then publishes this directory to GitHub Pages on pushes to `main` or manual runs on `main`. Set the repository's Pages source to GitHub Actions before the first deployment.
 - `prompts/`: task templates, not authoritative candidate counts or current protocol definitions.
 
 Edit source inputs or generators, not generated reports. Keep the README a concise introduction with basic reproduction commands; put detailed operational guidance here or in script docstrings.
